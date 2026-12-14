@@ -52,7 +52,7 @@ export const tools = [
   {
     name: "run_crawl",
     description:
-      "Start a new site crawl. Returns the crawl ID immediately; the crawl runs in the background. Use get_crawl_status to check progress.",
+      "Start an authorized background crawl. This sends requests to the site and writes crawl records. Returns the crawl ID immediately. Use get_crawl_status for progress.",
     schema: {
       siteId: z.string().describe("The site ID to crawl"),
       maxPages: z.number().optional().default(200).describe("Maximum pages to crawl (default 200)"),
